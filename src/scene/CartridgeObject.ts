@@ -1,7 +1,11 @@
 import * as THREE from 'three';
 import type { GameEntry } from '../data/games';
 import { cloneCartridgeMesh, type CartridgeTemplate } from './loadCartridgeTemplate';
-import { createBackLabelTexture, createTopFoldTexture } from './textures';
+import {
+  createBackLabelTexture,
+  createDevBannerTexture,
+  createTopFoldTexture,
+} from './textures';
 
 export { CART_D, CART_H, CART_W } from './cartDimensions';
 
@@ -77,6 +81,27 @@ export class CartridgeObject {
     frontLabel.rotation.y = Math.PI;
     this.group.add(frontLabel);
     this.hitMeshes.push(frontLabel);
+
+    if (game.inDevelopment) {
+      const bannerMap = createDevBannerTexture();
+      this.textures.push(bannerMap);
+      const banner = new THREE.Mesh(
+        new THREE.PlaneGeometry(labelW, labelH),
+        new THREE.MeshStandardMaterial({
+          map: bannerMap,
+          transparent: true,
+          depthWrite: false,
+          roughness: 0.55,
+          metalness: 0,
+          polygonOffset: true,
+          polygonOffsetFactor: -4,
+        }),
+      );
+      // Slightly in front of the cover art (outward along −Z)
+      banner.position.set(FRONT_LABEL_X, labelY, frontZ - 0.004);
+      banner.rotation.y = Math.PI;
+      this.group.add(banner);
+    }
 
     // Back caution sticker — wide on real carts
     const backW = shellW * 0.82;

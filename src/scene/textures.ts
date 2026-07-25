@@ -182,3 +182,32 @@ export function createTopFoldTexture(game: GameEntry): THREE.CanvasTexture {
   texture.anisotropy = 4;
   return texture;
 }
+
+/** Diagonal semi-transparent "In development" sash for unfinished carts. */
+export function createDevBannerTexture(): THREE.CanvasTexture {
+  const canvas = document.createElement('canvas');
+  canvas.width = 440;
+  canvas.height = 720;
+  const ctx = canvas.getContext('2d')!;
+  const w = canvas.width;
+  const h = canvas.height;
+
+  ctx.clearRect(0, 0, w, h);
+  ctx.save();
+  ctx.translate(w / 2, h / 2);
+  ctx.rotate(-Math.PI / 5);
+  const bandH = 78;
+  ctx.fillStyle = 'rgba(12, 12, 12, 0.62)';
+  ctx.fillRect(-w * 0.85, -bandH / 2, w * 1.7, bandH);
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+  ctx.font = 'bold 36px "IBM Plex Sans", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('IN DEVELOPMENT', 0, 1);
+  ctx.restore();
+
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = 4;
+  return texture;
+}

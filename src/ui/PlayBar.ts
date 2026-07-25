@@ -32,7 +32,9 @@ export class PlayBar {
     this.root.hidden = false;
     this.titleEl.textContent = game.title;
     if (game.status === 'live' && game.url) {
-      this.statusEl.textContent = 'Ready · drag to read the back';
+      this.statusEl.textContent = game.inDevelopment
+        ? 'In development · drag to read the back'
+        : 'Ready · drag to read the back';
       this.playBtn.disabled = false;
       this.playBtn.textContent = 'Play';
     } else {

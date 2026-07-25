@@ -41,6 +41,7 @@ npm run preview
 - `base: './'` in Vite — required for GitHub Pages.
 - Only commit when Thomas explicitly asks.
 - Live URLs: set `status: 'live'` and `url`; use `soon` + `url: null` for placeholders.
+- Set `inDevelopment: false` to remove the semi-transparent "In development" banner when a game ships.
 
 ## Verification
 
