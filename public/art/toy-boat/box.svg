@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="360" viewBox="0 0 280 360">
+  <rect width="280" height="360" fill="#0a1818"/>
+  <rect x="16" y="16" width="248" height="328" rx="4" fill="#2a8a8a"/>
+  <rect x="28" y="28" width="224" height="180" fill="#a0e8e8"/>
+  <text x="140" y="90" text-anchor="middle" fill="#0a2828" font-family="monospace" font-size="12" font-weight="bold">TOY BOAT</text>
+  <text x="140" y="115" text-anchor="middle" fill="#0a2828" font-family="monospace" font-size="12" font-weight="bold">TOY BOAT</text>
+  <path d="M100 170 L140 150 L180 170 L140 190 Z" fill="#c04040"/>
+  <text x="140" y="240" text-anchor="middle" fill="#0a2828" font-family="monospace" font-size="10">Wind. Lasso. Fountain.</text>
+  <text x="140" y="310" text-anchor="middle" fill="#a0e8e8" font-family="monospace" font-size="9">Nintendo Entertainment System</text>
+</svg>

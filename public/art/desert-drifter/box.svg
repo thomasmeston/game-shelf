@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="360" viewBox="0 0 280 360">
+  <rect width="280" height="360" fill="#1a0808"/>
+  <rect x="16" y="16" width="248" height="328" rx="4" fill="#b84a32"/>
+  <rect x="28" y="28" width="224" height="180" fill="#f0c090"/>
+  <text x="140" y="100" text-anchor="middle" fill="#2a1008" font-family="monospace" font-size="18" font-weight="bold">DESERT DRIFTER</text>
+  <rect x="60" y="140" width="160" height="8" fill="#8b4513"/>
+  <text x="140" y="240" text-anchor="middle" fill="#2a1008" font-family="monospace" font-size="10">Drive. Dodge. Drift.</text>
+  <text x="140" y="310" text-anchor="middle" fill="#f0c090" font-family="monospace" font-size="9">Nintendo Entertainment System</text>
+</svg>

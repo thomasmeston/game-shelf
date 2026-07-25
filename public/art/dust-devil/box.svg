@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="360" viewBox="0 0 280 360">
+  <rect width="280" height="360" fill="#1a1208"/>
+  <rect x="16" y="16" width="248" height="328" rx="4" fill="#c87941"/>
+  <rect x="28" y="28" width="224" height="180" fill="#f4d4a0"/>
+  <text x="140" y="80" text-anchor="middle" fill="#3d2510" font-family="monospace" font-size="14" font-weight="bold">THE LITTLE</text>
+  <text x="140" y="110" text-anchor="middle" fill="#3d2510" font-family="monospace" font-size="18" font-weight="bold">DUST DEVIL</text>
+  <ellipse cx="140" cy="170" rx="50" ry="20" fill="#8b6914" opacity="0.6"/>
+  <text x="140" y="240" text-anchor="middle" fill="#3d2510" font-family="monospace" font-size="10">Grow. Swirl. Wreck.</text>
+  <text x="140" y="310" text-anchor="middle" fill="#f4d4a0" font-family="monospace" font-size="9">Nintendo Entertainment System</text>
+</svg>

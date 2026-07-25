@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="80" viewBox="0 0 200 80">
+  <rect width="200" height="80" fill="#2a8a8a"/>
+  <rect y="8" width="200" height="64" fill="#4ab8b8"/>
+  <text x="100" y="32" text-anchor="middle" fill="#0a2828" font-family="monospace" font-size="8" font-weight="bold">TOY BOAT</text>
+  <text x="100" y="50" text-anchor="middle" fill="#0a2828" font-family="monospace" font-size="8" font-weight="bold">TOY BOAT</text>
+</svg>

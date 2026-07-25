@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="360" viewBox="0 0 280 360">
+  <rect width="280" height="360" fill="#0a140a"/>
+  <rect x="16" y="16" width="248" height="328" rx="4" fill="#3d6b3d"/>
+  <rect x="28" y="28" width="224" height="180" fill="#a0d0a0"/>
+  <text x="140" y="90" text-anchor="middle" fill="#0a180a" font-family="monospace" font-size="12" font-weight="bold">ECHOES OF</text>
+  <text x="140" y="115" text-anchor="middle" fill="#0a180a" font-family="monospace" font-size="12" font-weight="bold">THE BASIN</text>
+  <circle cx="140" cy="165" r="25" fill="#2a4a2a" stroke="#0a180a" stroke-width="2"/>
+  <text x="140" y="240" text-anchor="middle" fill="#0a180a" font-family="monospace" font-size="10">Tune. Decode. Survive.</text>
+  <text x="140" y="310" text-anchor="middle" fill="#a0d0a0" font-family="monospace" font-size="9">Tommy Entertainment System</text>
+</svg>
