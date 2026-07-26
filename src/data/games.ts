@@ -25,7 +25,7 @@ export const games: GameEntry[] = [
     inDevelopment: true,
     accent: '#c87941',
     art: {
-      label: './art/dust-devil/label.png',
+      label: './art/dust-devil/label.webp',
       box: './art/dust-devil/box.svg',
     },
   },
@@ -41,7 +41,7 @@ export const games: GameEntry[] = [
     inDevelopment: true,
     accent: '#5a7a9a',
     art: {
-      label: './art/stillpoint/label.png',
+      label: './art/stillpoint/label.webp',
       box: './art/stillpoint/box.svg',
     },
   },
@@ -57,7 +57,7 @@ export const games: GameEntry[] = [
     inDevelopment: true,
     accent: '#b84a32',
     art: {
-      label: './art/desert-drifter/label.png',
+      label: './art/desert-drifter/label.webp',
       box: './art/desert-drifter/box.svg',
     },
   },
@@ -73,7 +73,7 @@ export const games: GameEntry[] = [
     inDevelopment: true,
     accent: '#2a8a8a',
     art: {
-      label: './art/toy-boat/label.png',
+      label: './art/toy-boat/label.webp',
       box: './art/toy-boat/box.svg',
     },
   },
@@ -89,7 +89,7 @@ export const games: GameEntry[] = [
     inDevelopment: true,
     accent: '#3d6b3d',
     art: {
-      label: './art/echoes-of-the-basin/label.png',
+      label: './art/echoes-of-the-basin/label.webp',
       box: './art/echoes-of-the-basin/box.svg',
     },
   },
